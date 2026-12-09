@@ -1,0 +1,27 @@
+[project]
+name = "pdf-rag"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.165.2",
+    "fastembed>=0.9.1",
+    "langchain-google-genai>=4.5.4",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "pypdf>=7.3.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "rank-bm25>=0.2.2",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
