@@ -1,0 +1,210 @@
+[
+  {
+    "question": "By what year is a formal review of the framework with community input expected?",
+    "pages": [
+      3
+    ],
+    "answer": "No later than 2028."
+  },
+  {
+    "question": "How are major and minor versions of the framework numbered?",
+    "pages": [
+      3
+    ],
+    "answer": "Two numbers: the first is the generation (changes only with major revisions), the second after the dot tracks minor revisions."
+  },
+  {
+    "question": "How does the framework define risk?",
+    "pages": [
+      9
+    ],
+    "answer": "A composite measure of an event's probability of occurring and the magnitude of its consequences."
+  },
+  {
+    "question": "Does the framework tell organizations how much risk they should accept?",
+    "pages": [
+      12
+    ],
+    "answer": "No. It can be used to prioritize risk but does not prescribe risk tolerance."
+  },
+  {
+    "question": "What should happen if an AI system presents unacceptable levels of negative risk?",
+    "pages": [
+      13
+    ],
+    "answer": "Development and deployment should cease in a safe manner until risks can be sufficiently managed."
+  },
+  {
+    "question": "What is residual risk?",
+    "pages": [
+      13
+    ],
+    "answer": "Risk remaining after risk treatment."
+  },
+  {
+    "question": "What are the characteristics of trustworthy AI systems?",
+    "pages": [
+      7,
+      8,
+      17
+    ],
+    "answer": "Valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed."
+  },
+  {
+    "question": "Which trustworthiness characteristic is the base for all the others?",
+    "pages": [
+      5,
+      17
+    ],
+    "answer": "Valid and reliable."
+  },
+  {
+    "question": "How is reliability defined?",
+    "pages": [
+      18
+    ],
+    "answer": "The ability of an item to perform as required, without failure, for a given time interval, under given conditions."
+  },
+  {
+    "question": "What practices improve the safe operation of AI systems?",
+    "pages": [
+      19
+    ],
+    "answer": "Responsible design, development and deployment; clear information to deployers; responsible decisions by deployers and end users; documentation of risks based on evidence of incidents."
+  },
+  {
+    "question": "How do security and resilience differ?",
+    "pages": [
+      20
+    ],
+    "answer": "Resilience is returning to normal function after an unexpected adverse event; security includes resilience and also protocols to avoid, protect against, respond to or recover from attacks."
+  },
+  {
+    "question": "Which question does each of transparency, explainability and interpretability answer?",
+    "pages": [
+      22
+    ],
+    "answer": "Transparency: what happened. Explainability: how a decision was made. Interpretability: why it was made and what it means to the user."
+  },
+  {
+    "question": "What are the three major categories of AI bias?",
+    "pages": [
+      23
+    ],
+    "answer": "Systemic, computational and statistical, and human-cognitive."
+  },
+  {
+    "question": "What are the four functions of the AI RMF Core?",
+    "pages": [
+      8,
+      25
+    ],
+    "answer": "Govern, Map, Measure and Manage."
+  },
+  {
+    "question": "Which function cuts across all the others?",
+    "pages": [
+      5,
+      8,
+      25,
+      27
+    ],
+    "answer": "Govern."
+  },
+  {
+    "question": "What does GOVERN 1.6 require?",
+    "pages": [
+      28
+    ],
+    "answer": "Mechanisms to inventory AI systems, resourced according to organizational risk priorities."
+  },
+  {
+    "question": "What is covered by MAP 3.2?",
+    "pages": [
+      32
+    ],
+    "answer": "Potential costs, including non-monetary costs, from expected or realized AI errors or system functionality are examined and documented."
+  },
+  {
+    "question": "What does MEASURE 2.7 ask for?",
+    "pages": [
+      35
+    ],
+    "answer": "AI system security and resilience are evaluated and documented."
+  },
+  {
+    "question": "What is stated in MANAGE 4.3?",
+    "pages": [
+      38
+    ],
+    "answer": "Incidents and errors are communicated to relevant AI actors including affected communities, and tracking, response and recovery processes are followed and documented."
+  },
+  {
+    "question": "What should be in place for retiring an old AI system?",
+    "pages": [
+      28
+    ],
+    "answer": "Processes and procedures for decommissioning and phasing out safely without increasing risk or decreasing trustworthiness."
+  },
+  {
+    "question": "Who is responsible for AI governance in an organization?",
+    "pages": [
+      42
+    ],
+    "answer": "Organizational management, senior leadership and the Board of Directors."
+  },
+  {
+    "question": "Why is it hard to compare an AI system with a person doing the same job?",
+    "pages": [
+      11
+    ],
+    "answer": "AI systems carry out different tasks and perform them differently than humans, so a baseline is hard to systematize."
+  },
+  {
+    "question": "Can results from lab testing be trusted once a system is live?",
+    "pages": [
+      11
+    ],
+    "answer": "Not fully: measurements in controlled settings may differ from risks that emerge in real-world operation."
+  },
+  {
+    "question": "How can relying on outside vendors' data make measuring risk harder?",
+    "pages": [
+      10
+    ],
+    "answer": "Their risk metrics may not align with the deploying organization's, they may not be transparent about them, and customers' use of the data complicates measurement."
+  },
+  {
+    "question": "Which law directed NIST to create this framework?",
+    "pages": [
+      7,
+      8
+    ],
+    "answer": "The National Artificial Intelligence Initiative Act of 2020."
+  },
+  {
+    "question": "What is the fine for not complying with the framework?",
+    "pages": [],
+    "answer": ""
+  },
+  {
+    "question": "Which programming language must AI systems be written in?",
+    "pages": [],
+    "answer": ""
+  },
+  {
+    "question": "How much does AI RMF certification cost?",
+    "pages": [],
+    "answer": ""
+  },
+  {
+    "question": "What accuracy did GPT-4 score in NIST's tests?",
+    "pages": [],
+    "answer": ""
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "pages": [],
+    "answer": ""
+  }
+]
